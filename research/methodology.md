@@ -1,0 +1,3 @@
+# Methodology
+
+Secondary cross-sectional reanalysis of UK marketing manager responses, complemented by Indian industry reports and documentary cases (separate evidence streams). OLS with HC3 standard errors; complete-case scores; separate centred interactions for managerial support and data availability; exact Shapley R² decomposition across four predictors; standardized K-means with silhouette selection for k=2–6; ten-fold shuffled cross-validation for additive models. Outcome excluded from clustering. No causal or Indian population inference. Joint moderation, cluster stability and interaction-model cross-validation remain open.
